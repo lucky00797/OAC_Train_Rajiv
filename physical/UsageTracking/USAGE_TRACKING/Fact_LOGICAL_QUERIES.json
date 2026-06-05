@@ -1,0 +1,26 @@
+{
+  "physicalTable" : {
+    "name" : "Fact_LOGICAL_QUERIES",
+    "sourceTable" : "physicalTable:UsageTracking.USAGE_TRACKING.LOGICAL_QUERIES",
+    "overrideSourceCacheSetting" : false,
+    "joins" : [ {
+      "rightTable" : "physicalTable:UsageTracking.USAGE_TRACKING.Dim_INIT_BLOCK_INFO",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ECID",
+        "rightColumn" : "physicalColumn:UsageTracking.USAGE_TRACKING.Dim_INIT_BLOCK_INFO.ECID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:UsageTracking.USAGE_TRACKING.Dim_PHYSICAL_QUERIES",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ID",
+        "rightColumn" : "physicalColumn:UsageTracking.USAGE_TRACKING.Dim_PHYSICAL_QUERIES.LOGICAL_QUERY_ID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    } ]
+  }
+}

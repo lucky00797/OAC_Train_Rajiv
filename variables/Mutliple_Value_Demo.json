@@ -1,0 +1,15 @@
+{
+  "initBlock" : {
+    "name" : "Mutliple_Value_Demo",
+    "type" : "SESSION",
+    "connectionPool" : "connectionPool:Oracle_ADW.OAC_Demo_Rajiv",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT 'COMBINED_VAR',LISTAGG(VAR_VALUE,';') \nFROM variable_metadata"
+    } ],
+    "disable" : false,
+    "queryReturnsVariableNamesAndValues" : true,
+    "allowDeferredExecution" : true,
+    "cacheQueryResult" : false
+  }
+}

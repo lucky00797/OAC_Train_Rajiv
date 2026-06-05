@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_PHYSICAL_QUERIES",
+    "sourceTable" : "physicalTable:UsageTracking.USAGE_TRACKING.PHYSICAL_QUERIES",
+    "overrideSourceCacheSetting" : false
+  }
+}

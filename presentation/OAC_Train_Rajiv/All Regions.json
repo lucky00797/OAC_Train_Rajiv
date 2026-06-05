@@ -1,0 +1,150 @@
+{
+  "presentationTable" : {
+    "name" : "All Regions",
+    "presentationColumns" : [ {
+      "name" : "Country",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Country",
+      "localization" : {
+        "localizationKey" : "Country",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Country)"
+      }
+    }, {
+      "name" : "Postal Code",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Postal Code",
+      "localization" : {
+        "localizationKey" : "Postal Code",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Postal_Code)"
+      }
+    }, {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.City",
+      "localization" : {
+        "localizationKey" : "City",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_City)"
+      }
+    }, {
+      "name" : "State Name",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.State Name",
+      "localization" : {
+        "localizationKey" : "State Name",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_State_Name)"
+      }
+    }, {
+      "name" : "Short State",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Short State",
+      "localization" : {
+        "localizationKey" : "Short State",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Short_State)"
+      }
+    }, {
+      "name" : "County",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.County",
+      "localization" : {
+        "localizationKey" : "County",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_County)"
+      }
+    }, {
+      "name" : "Short County",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Short County",
+      "localization" : {
+        "localizationKey" : "Short County",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Short_County)"
+      }
+    }, {
+      "name" : "Community",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Community",
+      "localization" : {
+        "localizationKey" : "Community",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Community)"
+      }
+    }, {
+      "name" : "Short Community",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Short Community",
+      "localization" : {
+        "localizationKey" : "Short Community",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Short_Community)"
+      }
+    }, {
+      "name" : "Latitude",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Latitude",
+      "localization" : {
+        "localizationKey" : "Latitude",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Latitude)"
+      }
+    }, {
+      "name" : "Longitude",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Longitude",
+      "localization" : {
+        "localizationKey" : "Longitude",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Longitude)"
+      }
+    }, {
+      "name" : "Accuracy1",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim All Region.Accuracy1",
+      "localization" : {
+        "localizationKey" : "Accuracy1",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_Accuracy1)"
+      }
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:OAC_Train_Rajiv.Dim All Region",
+      "localization" : {
+        "localizationKey" : "H1",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions_H1)"
+      },
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.Total",
+        "localization" : {
+          "localizationKey" : "Total",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_Total)"
+        }
+      }, {
+        "name" : "Country",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.Country",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.All Regions.Country",
+        "localization" : {
+          "localizationKey" : "Country",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_Country)"
+        }
+      }, {
+        "name" : "State",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.State",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.All Regions.State Name",
+        "localization" : {
+          "localizationKey" : "State",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_State)"
+        }
+      }, {
+        "name" : "City",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.City",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.All Regions.City",
+        "localization" : {
+          "localizationKey" : "City",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_City)"
+        }
+      }, {
+        "name" : "County",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.County",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.All Regions.County",
+        "localization" : {
+          "localizationKey" : "County",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_County)"
+        }
+      }, {
+        "name" : "Detail",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim All Region.Detail",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.All Regions.Postal Code",
+        "localization" : {
+          "localizationKey" : "Detail",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_All_Regions_H1_Detail)"
+        }
+      } ]
+    } ],
+    "localization" : {
+      "localizationKey" : "All Regions",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_All_Regions)"
+    }
+  }
+}

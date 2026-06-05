@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_User_details",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.DW_USER_D",
+    "overrideSourceCacheSetting" : false
+  }
+}

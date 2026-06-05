@@ -1,0 +1,51 @@
+{
+  "presentationTable" : {
+    "name" : "Dim Init Block Info",
+    "presentationColumns" : [ {
+      "name" : "User Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.User Name"
+    }, {
+      "name" : "Repository Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Repository Name"
+    }, {
+      "name" : "Tenant Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Tenant Id"
+    }, {
+      "name" : "Service Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Service Name"
+    }, {
+      "name" : "Ecid",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Ecid"
+    }, {
+      "name" : "Session Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Session Id"
+    }, {
+      "name" : "Block Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Block Name"
+    }, {
+      "name" : "Start Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Start Ts"
+    }, {
+      "name" : "End Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.End Ts"
+    }, {
+      "name" : "Duration",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Duration"
+    }, {
+      "name" : "Notes",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Init Block Info.Notes"
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:Usage Tracking Demo.Dim Init Block Info",
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:Usage Tracking Demo.Dim Init Block Info.Total"
+      }, {
+        "name" : "Detail",
+        "sourceLogicalLevel" : "logicalLevel:Usage Tracking Demo.Dim Init Block Info.Detail",
+        "displayColumn" : "presentationColumn:Usage Tracking Demo.Dim Init Block Info.Ecid"
+      } ]
+    } ]
+  }
+}

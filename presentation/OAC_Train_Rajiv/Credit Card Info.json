@@ -1,0 +1,132 @@
+{
+  "presentationTable" : {
+    "name" : "Credit Card Info",
+    "presentationColumns" : [ {
+      "name" : "Row Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Row Wid",
+      "localization" : {
+        "localizationKey" : "Row Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Row_Wid)"
+      }
+    }, {
+      "name" : "Id",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Id",
+      "localization" : {
+        "localizationKey" : "Id",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Id)"
+      }
+    }, {
+      "name" : "Client Id",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Client Id",
+      "localization" : {
+        "localizationKey" : "Client Id",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Client_Id)"
+      }
+    }, {
+      "name" : "Card Brand",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Card Brand",
+      "localization" : {
+        "localizationKey" : "Card Brand",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Card_Brand)"
+      }
+    }, {
+      "name" : "Card Type",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Card Type",
+      "localization" : {
+        "localizationKey" : "Card Type",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Card_Type)"
+      }
+    }, {
+      "name" : "Card Number",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Card Number",
+      "localization" : {
+        "localizationKey" : "Card Number",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Card_Number)"
+      }
+    }, {
+      "name" : "Expires",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Expires",
+      "localization" : {
+        "localizationKey" : "Expires",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Expires)"
+      }
+    }, {
+      "name" : "Cvv",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Cvv",
+      "localization" : {
+        "localizationKey" : "Cvv",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Cvv)"
+      }
+    }, {
+      "name" : "Has Chip",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Has Chip",
+      "localization" : {
+        "localizationKey" : "Has Chip",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Has_Chip)"
+      }
+    }, {
+      "name" : "Num Cards Issued",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Num Cards Issued",
+      "localization" : {
+        "localizationKey" : "Num Cards Issued",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Num_Cards_Issued)"
+      }
+    }, {
+      "name" : "Credit Limit",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Credit Limit",
+      "localization" : {
+        "localizationKey" : "Credit Limit",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Credit_Limit)"
+      }
+    }, {
+      "name" : "Acct Open Date",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Acct Open Date",
+      "localization" : {
+        "localizationKey" : "Acct Open Date",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Acct_Open_Date)"
+      }
+    }, {
+      "name" : "Year Pin Last Changed",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Year Pin Last Changed",
+      "localization" : {
+        "localizationKey" : "Year Pin Last Changed",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Year_Pin_Last_Changed)"
+      }
+    }, {
+      "name" : "Card On Dark Web",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Card On Dark Web",
+      "localization" : {
+        "localizationKey" : "Card On Dark Web",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_Card_On_Dark_Web)"
+      }
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:OAC_Train_Rajiv.Dim Credit Card Info",
+      "localization" : {
+        "localizationKey" : "H1",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info_H1)"
+      },
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Credit Card Info.Total",
+        "localization" : {
+          "localizationKey" : "Total",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Credit_Card_Info_H1_Total)"
+        }
+      }, {
+        "name" : "Detail",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Credit Card Info.Detail",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Credit Card Info.Row Wid",
+        "localization" : {
+          "localizationKey" : "Detail",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Credit_Card_Info_H1_Detail)"
+        }
+      } ]
+    } ],
+    "localization" : {
+      "localizationKey" : "Credit Card Info",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Credit_Card_Info)"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "initBlock" : {
+    "name" : "Demo_Global_Var",
+    "type" : "GLOBAL",
+    "connectionPool" : "connectionPool:Oracle_ADW.OAC_Demo_Rajiv",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT SYSDATE, PER_NAME_MONTH, PER_NAME_YEAR\nFROM WC_DATE_D\nWHERE CALENDAR_DATE = TRUNC (SYSDATE-3650) AND ROWNUM=1\n"
+    } ],
+    "variables" : [ {
+      "name" : "System_Date",
+      "value" : "'2012-01-01'"
+    }, {
+      "name" : "Month_Name",
+      "value" : "'2015/06'"
+    }, {
+      "name" : "Year_Var",
+      "value" : "2012"
+    } ],
+    "runSchedule" : {
+      "interval" : 1,
+      "intervalUnit" : "HOURS",
+      "startingOn" : "2026-04-25 12:02:02.588"
+    },
+    "disable" : false
+  }
+}

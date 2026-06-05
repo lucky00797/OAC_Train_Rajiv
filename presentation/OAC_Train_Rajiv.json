@@ -1,0 +1,22 @@
+{
+  "subjectArea" : {
+    "name" : "OAC_Train_Rajiv",
+    "sourceBusinessModel" : "businessModel:OAC_Train_Rajiv",
+    "implicitFactColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Count",
+    "tableOrder" : [ {
+      "name" : "presentationTable:OAC_Train_Rajiv.All Regions"
+    }, {
+      "name" : "presentationTable:OAC_Train_Rajiv.Credit Card Info"
+    }, {
+      "name" : "presentationTable:OAC_Train_Rajiv.Due Date"
+    }, {
+      "name" : "presentationTable:OAC_Train_Rajiv.Transaction Date"
+    }, {
+      "name" : "presentationTable:OAC_Train_Rajiv.Fact Transaction"
+    } ],
+    "localization" : {
+      "localizationKey" : "OAC_Train_Rajiv",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv)"
+    }
+  }
+}

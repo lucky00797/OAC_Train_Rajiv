@@ -1,0 +1,13 @@
+{
+  "subjectArea" : {
+    "name" : "Usage Tracking Demo",
+    "sourceBusinessModel" : "businessModel:Usage Tracking Demo",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Usage Tracking Demo.Dim Init Block Info"
+    }, {
+      "name" : "presentationTable:Usage Tracking Demo.Dim Physical Queries"
+    }, {
+      "name" : "presentationTable:Usage Tracking Demo.Fact Logical Queries"
+    } ]
+  }
+}

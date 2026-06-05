@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "Dim Physical Queries",
+    "presentationColumns" : [ {
+      "name" : "Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Id"
+    }, {
+      "name" : "Logical Query Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Logical Query Id"
+    }, {
+      "name" : "Query Text",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Query Text"
+    }, {
+      "name" : "Query Blob",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Query Blob"
+    }, {
+      "name" : "Time Sec",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Time Sec"
+    }, {
+      "name" : "Row Count",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Row Count"
+    }, {
+      "name" : "Start Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Start Ts"
+    }, {
+      "name" : "Start Dt",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Start Dt"
+    }, {
+      "name" : "Start Hour Min",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Start Hour Min"
+    }, {
+      "name" : "End Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.End Ts"
+    }, {
+      "name" : "End Dt",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.End Dt"
+    }, {
+      "name" : "End Hour Min",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.End Hour Min"
+    }, {
+      "name" : "Hash Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Hash Id"
+    }, {
+      "name" : "Physical Hash Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Dim Physical Queries.Physical Hash Id"
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:Usage Tracking Demo.Dim Physical Queries",
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:Usage Tracking Demo.Dim Physical Queries.Total"
+      }, {
+        "name" : "Detail",
+        "sourceLogicalLevel" : "logicalLevel:Usage Tracking Demo.Dim Physical Queries.Detail",
+        "displayColumn" : "presentationColumn:Usage Tracking Demo.Dim Physical Queries.Logical Query Id"
+      } ]
+    } ]
+  }
+}

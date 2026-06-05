@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_Month_D",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.WC_MONTH_D",
+    "overrideSourceCacheSetting" : false
+  }
+}

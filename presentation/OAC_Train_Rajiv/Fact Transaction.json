@@ -1,0 +1,73 @@
+{
+  "presentationTable" : {
+    "name" : "Fact Transaction",
+    "presentationColumns" : [ {
+      "name" : "Transaction Count",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Count",
+      "localization" : {
+        "localizationKey" : "Transaction Count",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Count)"
+      }
+    }, {
+      "name" : "Transaction Amount",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount",
+      "localization" : {
+        "localizationKey" : "Transaction Amount",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount)"
+      }
+    }, {
+      "name" : "Transaction Amount - 3 Months rolling",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount - 3 Months rolling",
+      "localization" : {
+        "localizationKey" : "Transaction Amount - 3 Months rolling",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount_-_3_Months_rolling)"
+      }
+    }, {
+      "name" : "Transaction Amount - Ago",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount - Ago",
+      "localization" : {
+        "localizationKey" : "Transaction Amount - Ago",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount_-_Ago)"
+      }
+    }, {
+      "name" : "Transaction Amount - MTD",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount - MTD",
+      "localization" : {
+        "localizationKey" : "Transaction Amount - MTD",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount_-_MTD)"
+      }
+    }, {
+      "name" : "Transaction Amount - QTD",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount - QTD",
+      "localization" : {
+        "localizationKey" : "Transaction Amount - QTD",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount_-_QTD)"
+      }
+    }, {
+      "name" : "Transaction Amount - YTD",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount - YTD",
+      "localization" : {
+        "localizationKey" : "Transaction Amount - YTD",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Transaction_Amount_-_YTD)"
+      }
+    }, {
+      "name" : "Credit Card Transactions",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Credit Card Transactions",
+      "localization" : {
+        "localizationKey" : "Credit Card Transactions",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Credit_Card_Transactions)"
+      }
+    }, {
+      "name" : "Debit Card Transactions",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Debit Card Transactions",
+      "localization" : {
+        "localizationKey" : "Debit Card Transactions",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction_Debit_Card_Transactions)"
+      }
+    } ],
+    "localization" : {
+      "localizationKey" : "Fact Transaction",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Fact_Transaction)"
+    }
+  }
+}

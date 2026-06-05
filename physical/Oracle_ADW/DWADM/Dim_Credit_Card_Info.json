@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_Credit_Card_Info",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.DW_CREDIT_CARD_INFO_D",
+    "overrideSourceCacheSetting" : false
+  }
+}

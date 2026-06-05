@@ -1,0 +1,120 @@
+{
+  "presentationTable" : {
+    "name" : "Fact Logical Queries",
+    "presentationColumns" : [ {
+      "name" : "User Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.User Name"
+    }, {
+      "name" : "Repository Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Repository Name"
+    }, {
+      "name" : "Subject Area Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Subject Area Name"
+    }, {
+      "name" : "Node Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Node Id"
+    }, {
+      "name" : "Start Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Start Ts"
+    }, {
+      "name" : "Start Dt",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Start Dt"
+    }, {
+      "name" : "Start Hour Min",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Start Hour Min"
+    }, {
+      "name" : "End Ts",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.End Ts"
+    }, {
+      "name" : "End Dt",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.End Dt"
+    }, {
+      "name" : "End Hour Min",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.End Hour Min"
+    }, {
+      "name" : "Query Text",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Query Text"
+    }, {
+      "name" : "Query Blob",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Query Blob"
+    }, {
+      "name" : "Query Key",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Query Key"
+    }, {
+      "name" : "Success Flg",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Success Flg"
+    }, {
+      "name" : "Row Count",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Row Count"
+    }, {
+      "name" : "Total Time Sec",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Total Time Sec"
+    }, {
+      "name" : "Compile Time Sec",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Compile Time Sec"
+    }, {
+      "name" : "Num Db Query",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Num Db Query"
+    }, {
+      "name" : "Cum Db Time Sec",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Cum Db Time Sec"
+    }, {
+      "name" : "Cum Num Db Row",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Cum Num Db Row"
+    }, {
+      "name" : "Cache Ind Flg",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Cache Ind Flg"
+    }, {
+      "name" : "Query Src Cd",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Query Src Cd"
+    }, {
+      "name" : "Saw Src Path",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Saw Src Path"
+    }, {
+      "name" : "Saw Dashboard",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Saw Dashboard"
+    }, {
+      "name" : "Saw Dashboard Pg",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Saw Dashboard Pg"
+    }, {
+      "name" : "Presentation Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Presentation Name"
+    }, {
+      "name" : "Error Text",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Error Text"
+    }, {
+      "name" : "Impersonator User Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Impersonator User Name"
+    }, {
+      "name" : "Num Cache Inserted",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Num Cache Inserted"
+    }, {
+      "name" : "Num Cache Hits",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Num Cache Hits"
+    }, {
+      "name" : "Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Id"
+    }, {
+      "name" : "Ecid",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Ecid"
+    }, {
+      "name" : "Tenant Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Tenant Id"
+    }, {
+      "name" : "Service Name",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Service Name"
+    }, {
+      "name" : "Session Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Session Id"
+    }, {
+      "name" : "Hash Id",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Hash Id"
+    }, {
+      "name" : "Total Temp Kb",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Total Temp Kb"
+    }, {
+      "name" : "Resp Time Sec",
+      "sourceLogicalColumn" : "logicalColumn:Usage Tracking Demo.Fact Logical Queries.Resp Time Sec"
+    } ]
+  }
+}

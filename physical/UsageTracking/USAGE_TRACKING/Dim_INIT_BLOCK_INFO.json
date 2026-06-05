@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_INIT_BLOCK_INFO",
+    "sourceTable" : "physicalTable:UsageTracking.USAGE_TRACKING.INIT_BLOCK_INFO",
+    "overrideSourceCacheSetting" : false
+  }
+}

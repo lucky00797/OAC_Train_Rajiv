@@ -1,0 +1,492 @@
+{
+  "presentationTable" : {
+    "name" : "Transaction Date",
+    "presentationColumns" : [ {
+      "name" : "Row Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Row Wid",
+      "localization" : {
+        "localizationKey" : "Row Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Row_Wid)"
+      }
+    }, {
+      "name" : "Calendar Date",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Calendar Date",
+      "localization" : {
+        "localizationKey" : "Calendar Date",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Calendar_Date)"
+      }
+    }, {
+      "name" : "Cal Half",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Half",
+      "localization" : {
+        "localizationKey" : "Cal Half",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Half)"
+      }
+    }, {
+      "name" : "Cal Month",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Month",
+      "localization" : {
+        "localizationKey" : "Cal Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Month)"
+      }
+    }, {
+      "name" : "Cal Qtr",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Qtr",
+      "localization" : {
+        "localizationKey" : "Cal Qtr",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Qtr)"
+      }
+    }, {
+      "name" : "Cal Trimester",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Trimester",
+      "localization" : {
+        "localizationKey" : "Cal Trimester",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Trimester)"
+      }
+    }, {
+      "name" : "Cal Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Week",
+      "localization" : {
+        "localizationKey" : "Cal Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Week)"
+      }
+    }, {
+      "name" : "Cal Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Cal Year",
+      "localization" : {
+        "localizationKey" : "Cal Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Cal_Year)"
+      }
+    }, {
+      "name" : "Datasource Num Id",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Datasource Num Id",
+      "localization" : {
+        "localizationKey" : "Datasource Num Id",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Datasource_Num_Id)"
+      }
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Date Key",
+      "localization" : {
+        "localizationKey" : "Date Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Date_Key)"
+      }
+    }, {
+      "name" : "Day Ago Dt",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Ago Dt",
+      "localization" : {
+        "localizationKey" : "Day Ago Dt",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Ago_Dt)"
+      }
+    }, {
+      "name" : "Day Ago Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Ago Key",
+      "localization" : {
+        "localizationKey" : "Day Ago Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Ago_Key)"
+      }
+    }, {
+      "name" : "Day Ago Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Ago Wid",
+      "localization" : {
+        "localizationKey" : "Day Ago Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Ago_Wid)"
+      }
+    }, {
+      "name" : "Day Dt",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Dt",
+      "localization" : {
+        "localizationKey" : "Day Dt",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Dt)"
+      }
+    }, {
+      "name" : "Day Name",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Name",
+      "localization" : {
+        "localizationKey" : "Day Name",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Name)"
+      }
+    }, {
+      "name" : "Day Of Month",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Of Month",
+      "localization" : {
+        "localizationKey" : "Day Of Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Of_Month)"
+      }
+    }, {
+      "name" : "Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Of Week",
+      "localization" : {
+        "localizationKey" : "Day Of Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Of_Week)"
+      }
+    }, {
+      "name" : "Day Of Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Day Of Year",
+      "localization" : {
+        "localizationKey" : "Day Of Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Day_Of_Year)"
+      }
+    }, {
+      "name" : "Fscl Day Of Month",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Day Of Month",
+      "localization" : {
+        "localizationKey" : "Fscl Day Of Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Day_Of_Month)"
+      }
+    }, {
+      "name" : "Fscl Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Day Of Week",
+      "localization" : {
+        "localizationKey" : "Fscl Day Of Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Day_Of_Week)"
+      }
+    }, {
+      "name" : "Fscl Day Of Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Day Of Year",
+      "localization" : {
+        "localizationKey" : "Fscl Day Of Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Day_Of_Year)"
+      }
+    }, {
+      "name" : "Fscl Half",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Half",
+      "localization" : {
+        "localizationKey" : "Fscl Half",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Half)"
+      }
+    }, {
+      "name" : "Fscl Month",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Month",
+      "localization" : {
+        "localizationKey" : "Fscl Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Month)"
+      }
+    }, {
+      "name" : "Fscl Qtr",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Qtr",
+      "localization" : {
+        "localizationKey" : "Fscl Qtr",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Qtr)"
+      }
+    }, {
+      "name" : "Fscl Trimester",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Trimester",
+      "localization" : {
+        "localizationKey" : "Fscl Trimester",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Trimester)"
+      }
+    }, {
+      "name" : "Fscl Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Week",
+      "localization" : {
+        "localizationKey" : "Fscl Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Week)"
+      }
+    }, {
+      "name" : "Fscl Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Year",
+      "localization" : {
+        "localizationKey" : "Fscl Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Year)"
+      }
+    }, {
+      "name" : "Fscl Fst Day Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Fscl Fst Day Key",
+      "localization" : {
+        "localizationKey" : "Fscl Fst Day Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fscl_Fst_Day_Key)"
+      }
+    }, {
+      "name" : "Half Ago Dt",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Half Ago Dt",
+      "localization" : {
+        "localizationKey" : "Half Ago Dt",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Half_Ago_Dt)"
+      }
+    }, {
+      "name" : "Half Ago Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Half Ago Key",
+      "localization" : {
+        "localizationKey" : "Half Ago Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Half_Ago_Key)"
+      }
+    }, {
+      "name" : "Half Ago Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Half Ago Wid",
+      "localization" : {
+        "localizationKey" : "Half Ago Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Half_Ago_Wid)"
+      }
+    }, {
+      "name" : "Integration Id",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Integration Id",
+      "localization" : {
+        "localizationKey" : "Integration Id",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Integration_Id)"
+      }
+    }, {
+      "name" : "Month Ago Dt",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Month Ago Dt",
+      "localization" : {
+        "localizationKey" : "Month Ago Dt",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Month_Ago_Dt)"
+      }
+    }, {
+      "name" : "Month Ago Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Month Ago Key",
+      "localization" : {
+        "localizationKey" : "Month Ago Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Month_Ago_Key)"
+      }
+    }, {
+      "name" : "Month Ago Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Month Ago Wid",
+      "localization" : {
+        "localizationKey" : "Month Ago Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Month_Ago_Wid)"
+      }
+    }, {
+      "name" : "Month Name",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Month Name",
+      "localization" : {
+        "localizationKey" : "Month Name",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Month_Name)"
+      }
+    }, {
+      "name" : "Period Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Period Key",
+      "localization" : {
+        "localizationKey" : "Period Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Period_Key)"
+      }
+    }, {
+      "name" : "Per Name Fscl Half",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Half",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Half",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Half)"
+      }
+    }, {
+      "name" : "Per Name Fscl Mnth",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Mnth",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Mnth",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Mnth)"
+      }
+    }, {
+      "name" : "Per Name Fscl Qtr",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Qtr",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Qtr",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Qtr)"
+      }
+    }, {
+      "name" : "Per Name Fscl Ter",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Ter",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Ter",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Ter)"
+      }
+    }, {
+      "name" : "Per Name Fscl Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Week",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Week)"
+      }
+    }, {
+      "name" : "Per Name Fscl Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Fscl Year",
+      "localization" : {
+        "localizationKey" : "Per Name Fscl Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Fscl_Year)"
+      }
+    }, {
+      "name" : "Per Name Half",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Half",
+      "localization" : {
+        "localizationKey" : "Per Name Half",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Half)"
+      }
+    }, {
+      "name" : "Per Name Month",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Month",
+      "localization" : {
+        "localizationKey" : "Per Name Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Month)"
+      }
+    }, {
+      "name" : "Per Name Qtr",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Qtr",
+      "localization" : {
+        "localizationKey" : "Per Name Qtr",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Qtr)"
+      }
+    }, {
+      "name" : "Per Name Ter",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Ter",
+      "localization" : {
+        "localizationKey" : "Per Name Ter",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Ter)"
+      }
+    }, {
+      "name" : "Per Name Week",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Week",
+      "localization" : {
+        "localizationKey" : "Per Name Week",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Week)"
+      }
+    }, {
+      "name" : "Per Name Offset Wk",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Offset Wk",
+      "localization" : {
+        "localizationKey" : "Per Name Offset Wk",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Offset_Wk)"
+      }
+    }, {
+      "name" : "Per Name Year",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Per Name Year",
+      "localization" : {
+        "localizationKey" : "Per Name Year",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Per_Name_Year)"
+      }
+    }, {
+      "name" : "Quarter Ago Dt",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Quarter Ago Dt",
+      "localization" : {
+        "localizationKey" : "Quarter Ago Dt",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Quarter_Ago_Dt)"
+      }
+    }, {
+      "name" : "Quarter Ago Key",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Quarter Ago Key",
+      "localization" : {
+        "localizationKey" : "Quarter Ago Key",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Quarter_Ago_Key)"
+      }
+    }, {
+      "name" : "Quarter Ago Wid",
+      "sourceLogicalColumn" : "logicalColumn:OAC_Train_Rajiv.Dim Transaction Date.Quarter Ago Wid",
+      "localization" : {
+        "localizationKey" : "Quarter Ago Wid",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Quarter_Ago_Wid)"
+      }
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:OAC_Train_Rajiv.Dim Transaction Date",
+      "localization" : {
+        "localizationKey" : "H1",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_H1)"
+      },
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Total",
+        "localization" : {
+          "localizationKey" : "Total",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Total)"
+        }
+      }, {
+        "name" : "Year",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Year",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Year",
+        "localization" : {
+          "localizationKey" : "Year",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Year)"
+        }
+      }, {
+        "name" : "Quarter",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Quarter",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Qtr",
+        "localization" : {
+          "localizationKey" : "Quarter",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Quarter)"
+        }
+      }, {
+        "name" : "Month",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Month",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Month",
+        "localization" : {
+          "localizationKey" : "Month",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Month)"
+        }
+      }, {
+        "name" : "Week",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Week",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Week",
+        "localization" : {
+          "localizationKey" : "Week",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Week)"
+        }
+      }, {
+        "name" : "Day",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Day",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Row Wid",
+        "localization" : {
+          "localizationKey" : "Day",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_H1_Day)"
+        }
+      } ]
+    }, {
+      "name" : "Fiscal Year Heirarchy",
+      "sourceLogicalTable" : "logicalTable:OAC_Train_Rajiv.Dim Transaction Date",
+      "localization" : {
+        "localizationKey" : "Fiscal Year Heirarchy",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date_Fiscal_Year_Heirarchy)"
+      },
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Total",
+        "localization" : {
+          "localizationKey" : "Total",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Total)"
+        }
+      }, {
+        "name" : "Fiscal Year",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Year",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Fscl Year",
+        "localization" : {
+          "localizationKey" : "Fiscal Year",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Fiscal_Year)"
+        }
+      }, {
+        "name" : "Fiscal Quarter",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Quarter",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Fscl Qtr",
+        "localization" : {
+          "localizationKey" : "Fiscal Quarter",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Fiscal_Quarter)"
+        }
+      }, {
+        "name" : "Fiscal Month",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Month",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Fscl Mnth",
+        "localization" : {
+          "localizationKey" : "Fiscal Month",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Fiscal_Month)"
+        }
+      }, {
+        "name" : "Fiscal Week",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Week",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Per Name Fscl Week",
+        "localization" : {
+          "localizationKey" : "Fiscal Week",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Fiscal_Week)"
+        }
+      }, {
+        "name" : "Fiscal Day",
+        "sourceLogicalLevel" : "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Day",
+        "displayColumn" : "presentationColumn:OAC_Train_Rajiv.Transaction Date.Row Wid",
+        "localization" : {
+          "localizationKey" : "Fiscal Day",
+          "nameVariable" : "VALUEOF(NQ_SESSION.CN_Transaction_Date_Fiscal_Year_Heirarchy_Fiscal_Day)"
+        }
+      } ]
+    } ],
+    "localization" : {
+      "localizationKey" : "Transaction Date",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_OAC_Train_Rajiv_Transaction_Date)"
+    }
+  }
+}

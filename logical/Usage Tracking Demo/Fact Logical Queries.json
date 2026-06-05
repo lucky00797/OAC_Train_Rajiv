@@ -1,0 +1,561 @@
+{
+  "logicalTable" : {
+    "name" : "Fact Logical Queries",
+    "type" : "FACT",
+    "logicalColumns" : [ {
+      "name" : "User Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.USER_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Repository Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.REPOSITORY_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Subject Area Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SUBJECT_AREA_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Node Id",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.NODE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Start Ts",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.START_TS" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Start Dt",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.START_DT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Start Hour Min",
+      "dataType" : "CHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.START_HOUR_MIN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "End Ts",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.END_TS" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "End Dt",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.END_DT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "End Hour Min",
+      "dataType" : "CHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.END_HOUR_MIN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Query Text",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.QUERY_TEXT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Query Blob",
+      "dataType" : "LONGVARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.QUERY_BLOB" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Query Key",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.QUERY_KEY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Success Flg",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SUCCESS_FLG" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Row Count",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ROW_COUNT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Total Time Sec",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.TOTAL_TIME_SEC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Compile Time Sec",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.COMPILE_TIME_SEC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Num Db Query",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.NUM_DB_QUERY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cum Db Time Sec",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.CUM_DB_TIME_SEC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cum Num Db Row",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.CUM_NUM_DB_ROW" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cache Ind Flg",
+      "dataType" : "CHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.CACHE_IND_FLG" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Query Src Cd",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.QUERY_SRC_CD" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Saw Src Path",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SAW_SRC_PATH" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Saw Dashboard",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SAW_DASHBOARD" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Saw Dashboard Pg",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SAW_DASHBOARD_PG" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Presentation Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.PRESENTATION_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Error Text",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ERROR_TEXT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Impersonator User Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.IMPERSONATOR_USER_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Num Cache Inserted",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.NUM_CACHE_INSERTED" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Num Cache Hits",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.NUM_CACHE_HITS" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Id",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ecid",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.ECID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tenant Id",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.TENANT_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Service Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SERVICE_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Session Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.SESSION_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Hash Id",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.HASH_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Total Temp Kb",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.TOTAL_TEMP_KB" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Resp Time Sec",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_LOGICAL_QUERIES",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES.RESP_TIME_SEC" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "Fact_LOGICAL_QUERIES",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:UsageTracking.USAGE_TRACKING.Fact_LOGICAL_QUERIES" ]
+      },
+      "dataGranularity" : [ "logicalLevel:Usage Tracking Demo.Dim Init Block Info.Detail", "logicalLevel:Usage Tracking Demo.Dim Physical Queries.Detail" ],
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "joins" : [ {
+      "rightTable" : "logicalTable:Usage Tracking Demo.Dim Init Block Info",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    }, {
+      "rightTable" : "logicalTable:Usage Tracking Demo.Dim Physical Queries",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    } ]
+  }
+}

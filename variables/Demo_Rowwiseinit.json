@@ -1,0 +1,15 @@
+{
+  "initBlock" : {
+    "name" : "Demo_Rowwiseinit",
+    "type" : "SESSION",
+    "connectionPool" : "connectionPool:Oracle_ADW.OAC_Demo_Rajiv",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT VAR_NAME, VAR_VALUE\nFROM VARIABLE_METADATA;"
+    } ],
+    "disable" : false,
+    "queryReturnsVariableNamesAndValues" : true,
+    "allowDeferredExecution" : true,
+    "cacheQueryResult" : false
+  }
+}

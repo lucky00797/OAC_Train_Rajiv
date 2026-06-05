@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_All_Region",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.ALL_REGION",
+    "overrideSourceCacheSetting" : false
+  }
+}

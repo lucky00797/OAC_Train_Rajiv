@@ -1,0 +1,21 @@
+{
+  "initBlock" : {
+    "name" : "Demo_Session_var",
+    "type" : "SESSION",
+    "connectionPool" : "connectionPool:Oracle_ADW.OAC_Demo_Rajiv",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT SYSDATE FROM DUAL;"
+    } ],
+    "variables" : [ {
+      "name" : "Current_Date_session",
+      "value" : "'2012-02-01'",
+      "enableUsersToSetValue" : false,
+      "securitySensitive" : false
+    } ],
+    "disable" : false,
+    "queryReturnsVariableNamesAndValues" : false,
+    "allowDeferredExecution" : true,
+    "cacheQueryResult" : false
+  }
+}

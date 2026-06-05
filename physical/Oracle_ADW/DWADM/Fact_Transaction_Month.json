@@ -1,0 +1,53 @@
+{
+  "physicalTable" : {
+    "name" : "Fact_Transaction_Month",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.DW_TRANSACTION_MONTH_F",
+    "overrideSourceCacheSetting" : false,
+    "joins" : [ {
+      "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_Month_D",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.TRANS_MONTH_WID",
+        "rightColumn" : "physicalColumn:Oracle_ADW.DWADM.Dim_Month_D.ROW_WID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_All_Region",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.ZIP",
+        "rightColumn" : "physicalColumn:Oracle_ADW.DWADM.Dim_All_Region.POSTAL_CODE"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.CARD_ID",
+        "rightColumn" : "physicalColumn:Oracle_ADW.DWADM.Dim_Credit_Card_Info.ID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_User_details",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.CLIENT_ID",
+        "rightColumn" : "physicalColumn:Oracle_ADW.DWADM.Dim_User_details.ID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.CARD_ID",
+        "rightColumn" : "physicalColumn:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner.ID"
+      } ],
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    } ]
+  }
+}

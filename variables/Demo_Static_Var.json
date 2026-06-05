@@ -1,0 +1,10 @@
+{
+  "initBlock" : {
+    "name" : "Demo_Static_Var",
+    "type" : "STATIC",
+    "variables" : [ {
+      "name" : "Var_Year",
+      "value" : "2015"
+    } ]
+  }
+}

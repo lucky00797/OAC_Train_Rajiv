@@ -1,0 +1,190 @@
+{
+  "logicalTable" : {
+    "name" : "Fact Transaction",
+    "type" : "FACT",
+    "logicalColumns" : [ {
+      "name" : "Transaction Count",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_Transaction",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction.TRANS_ID" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "COUNT"
+      }
+    }, {
+      "name" : "Transaction Amount",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_Transaction",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction.AMOUNT" ]
+          }
+        }, {
+          "logicalTableSource" : "Fact_Transaction_Month",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.AMOUNT" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM"
+      }
+    }, {
+      "name" : "Transaction Amount - MTD",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "TODATE(%1 , %2)",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount", "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Month" ]
+        }
+      }
+    }, {
+      "name" : "Transaction Amount - QTD",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "TODATE(%1, %2 )",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount", "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Quarter" ]
+        }
+      }
+    }, {
+      "name" : "Transaction Amount - YTD",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "TODATE(%1, %2 )",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount", "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Year" ]
+        }
+      }
+    }, {
+      "name" : "Transaction Amount - Ago",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "AGO(%1 ,  1)",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount" ]
+        }
+      }
+    }, {
+      "name" : "Transaction Amount - 3 Months rolling",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "PERIODROLLING(%1 , -3, 3)",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount" ]
+        }
+      }
+    }, {
+      "name" : "Credit Card Transactions",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "FILTER(%1 USING %2='Credit' )",
+          "expressionObjects" : [ "logicalColumn:OAC_Train_Rajiv.Fact Transaction.Transaction Amount", "logicalColumn:OAC_Train_Rajiv.Dim Credit Card Info.Card Type" ]
+        }
+      }
+    }, {
+      "name" : "Debit Card Transactions",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact_Transaction",
+          "physicalExpression" : {
+            "expressionTemplate" : "CASE WHEN %1  ='Debit' THEN %2 END",
+            "expressionObjects" : [ "physicalColumn:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner.CARD_TYPE", "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction.AMOUNT" ]
+          }
+        }, {
+          "logicalTableSource" : "Fact_Transaction_Month",
+          "physicalExpression" : {
+            "expressionTemplate" : "CASE WHEN %1 ='Debit' THEN %2 END",
+            "expressionObjects" : [ "physicalColumn:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner.CARD_TYPE", "physicalColumn:Oracle_ADW.DWADM.Fact_Transaction_Month.AMOUNT" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM"
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "Fact_Transaction_Month",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:Oracle_ADW.DWADM.Fact_Transaction_Month", "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner" ],
+        "logicalTableSourceJoins" : [ {
+          "leftTable" : "physicalTable:Oracle_ADW.DWADM.Fact_Transaction_Month",
+          "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner",
+          "joinType" : "INNER",
+          "disable" : false
+        } ]
+      },
+      "dataGranularity" : [ "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Day", "logicalLevel:OAC_Train_Rajiv.Dim Due Date.Day", "logicalLevel:OAC_Train_Rajiv.Dim Credit Card Info.Detail", "logicalLevel:OAC_Train_Rajiv.Dim All Region.Detail" ],
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    }, {
+      "name" : "Fact_Transaction",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:Oracle_ADW.DWADM.Fact_Transaction", "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner" ],
+        "logicalTableSourceJoins" : [ {
+          "leftTable" : "physicalTable:Oracle_ADW.DWADM.Fact_Transaction",
+          "rightTable" : "physicalTable:Oracle_ADW.DWADM.Dim_Credit_Card_Info_Inner",
+          "joinType" : "INNER",
+          "disable" : false
+        } ]
+      },
+      "dataGranularity" : [ "logicalLevel:OAC_Train_Rajiv.Dim All Region.Detail", "logicalLevel:OAC_Train_Rajiv.Dim Credit Card Info.Detail", "logicalLevel:OAC_Train_Rajiv.Dim Due Date.Day", "logicalLevel:OAC_Train_Rajiv.Dim Transaction Date.Fiscal Day" ],
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "joins" : [ {
+      "rightTable" : "logicalTable:OAC_Train_Rajiv.Dim All Region",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    }, {
+      "rightTable" : "logicalTable:OAC_Train_Rajiv.Dim Credit Card Info",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    }, {
+      "rightTable" : "logicalTable:OAC_Train_Rajiv.Dim Due Date",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    }, {
+      "rightTable" : "logicalTable:OAC_Train_Rajiv.Dim Transaction Date",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE",
+      "drivingTable" : "None"
+    } ]
+  }
+}

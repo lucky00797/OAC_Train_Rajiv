@@ -1,0 +1,7 @@
+{
+  "physicalTable" : {
+    "name" : "Dim_Transaction_Date",
+    "sourceTable" : "physicalTable:Oracle_ADW.DWADM.WC_DATE_D",
+    "overrideSourceCacheSetting" : false
+  }
+}
